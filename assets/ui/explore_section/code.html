@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<title>Stitch Design</title>
+<link href="data:image/x-icon;base64," rel="icon" type="image/x-icon"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary": "#06f957",
+              "background-light": "#f5f8f6",
+              "background-dark": "#0f2316",
+            },
+            fontFamily: {
+              "display": ["Inter"]
+            },
+            borderRadius: {
+              "DEFAULT": "0.5rem",
+              "lg": "1rem",
+              "xl": "1.5rem",
+              "full": "9999px"
+            },
+          },
+        },
+      }
+    </script>
+<style>
+      .material-symbols-outlined {
+        font-variation-settings:
+        'FILL' 1,
+        'wght' 400,
+        'GRAD' 0,
+        'opsz' 24
+      }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display text-gray-800 dark:text-gray-200">
+<div class="relative flex h-auto min-h-screen w-full flex-col justify-between overflow-x-hidden">
+<div class="flex-grow">
+<header class="sticky top-0 z-10 bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-sm">
+<div class="flex items-center p-4">
+<h1 class="flex-1 text-center text-lg font-bold text-gray-900 dark:text-white">Explore</h1>
+<button class="flex h-10 w-10 items-center justify-center rounded-full text-gray-900 dark:text-white">
+<span class="material-symbols-outlined text-2xl">search</span>
+</button>
+</div>
+<nav class="overflow-x-auto">
+<div class="flex border-b border-gray-200/10 dark:border-gray-800/80 px-4">
+<a class="whitespace-nowrap border-b-2 border-primary px-2 py-3 text-sm font-bold text-primary" href="#">Football</a>
+<a class="whitespace-nowrap border-b-2 border-transparent px-2 py-3 text-sm font-medium text-gray-500 dark:text-gray-400 hover:text-gray-900 dark:hover:text-white" href="#">Basketball</a>
+<a class="whitespace-nowrap border-b-2 border-transparent px-2 py-3 text-sm font-medium text-gray-500 dark:text-gray-400 hover:text-gray-900 dark:hover:text-white" href="#">Volleyball</a>
+<a class="whitespace-nowrap border-b-2 border-transparent px-2 py-3 text-sm font-medium text-gray-500 dark:text-gray-400 hover:text-gray-900 dark:hover:text-white" href="#">MMA</a>
+<a class="whitespace-nowrap border-b-2 border-transparent px-2 py-3 text-sm font-medium text-gray-500 dark:text-gray-400 hover:text-gray-900 dark:hover:text-white" href="#">eSports</a>
+</div>
+</nav>
+</header>
+<main class="p-4 space-y-8">
+<section>
+<h2 class="text-lg font-bold text-gray-900 dark:text-white mb-4">Leagues</h2>
+<div class="space-y-4">
+<div class="relative flex items-center gap-4 rounded-xl bg-gray-500/10 dark:bg-gray-500/5 p-4 overflow-hidden shadow-sm hover:shadow-lg transition-shadow duration-300">
+<div class="flex-1 z-10">
+<p class="text-sm font-medium text-primary">Football</p>
+<p class="text-base font-bold text-gray-900 dark:text-white mt-1">Premier League</p>
+<p class="text-sm text-gray-600 dark:text-gray-400 mt-1">Live matches and highlights</p>
+</div>
+<div class="w-24 h-16 bg-center bg-no-repeat bg-cover rounded-lg flex-shrink-0" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuC2b1pJFV_HAVnAJvYrQLM8yixKBJgKRqSC48KYIueQ3bKWy2XWJ3t1W25HsrrYMpxjtrDLe-kMfaACWryI0lro2ADKhu2lCZqzc8IXJbqxlnyY1MAQoYUcuCSalAnhgJlCdVKWTTaC6j9h7XU9mKtrHYVgPCww4sFSmVjY9X_1kLMuwrLQDGFv9GHHaqu_Ppq5sO0g-3IqVotGhtJFwnbTy3aOfTve0bx4faXw2uTS_keg85BTH35LCIWU1BSKU9xQ1XT9DTNNRZU");'></div>
+<div class="absolute inset-0 bg-gradient-to-r from-background-light via-background-light to-transparent dark:from-background-dark dark:via-background-dark dark:to-transparent"></div>
+</div>
+<div class="relative flex items-center gap-4 rounded-xl bg-gray-500/10 dark:bg-gray-500/5 p-4 overflow-hidden shadow-sm hover:shadow-lg transition-shadow duration-300">
+<div class="flex-1 z-10">
+<p class="text-sm font-medium text-primary">Football</p>
+<p class="text-base font-bold text-gray-900 dark:text-white mt-1">La Liga</p>
+<p class="text-sm text-gray-600 dark:text-gray-400 mt-1">Spanish football league</p>
+</div>
+<div class="w-24 h-16 bg-center bg-no-repeat bg-cover rounded-lg flex-shrink-0" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCd0qhMlQo0L7s66rTHqGMC07tPvecbu5Hoa6oyO-ndJiTD-D3ONwOukIN-LMjov5waHNmqnxaDdkkUhYj2bM-ehL00VOztzfjXYfX8CWZaJ9pddE6W7rUtLYc5lJUQnx8Rrp2Px1OlkYriaitUNfKMwi7ci4oqxL0zaO-xdXrRqgBH4ALmjkjI7AiWED7ChnywEzPjrii8pZjbtXhFKzEPfwL3Riy6C7JQH6tyMrZU2uA9vnOdLnS_AG9KzeaOGb9vOWyWsuq2SCQ");'></div>
+<div class="absolute inset-0 bg-gradient-to-r from-background-light via-background-light to-transparent dark:from-background-dark dark:via-background-dark dark:to-transparent"></div>
+</div>
+</div>
+</section>
+<section>
+<h2 class="text-lg font-bold text-gray-900 dark:text-white mb-4">Live Now</h2>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+<div class="relative rounded-xl overflow-hidden shadow-lg group">
+<div class="w-full h-32 bg-center bg-no-repeat bg-cover" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuD7v82qDh2UkIGrCW9_JMjRFsJOYtBTQqmT3E2UE1LjHzeYZBjZMPLDxWF2bmhAR9f2cWACdUN8eueeZuybidFxmpQrE-QMMRFFnZobiUoNuSmXf9zHQamGUObTIPaK3UfHZ0mhAnLYT_gkUuq3-_FxXhAjnmkVNNF03Lx-DYhQbVa5-iC8otu6LLV2JMDNXxQC7PL_yBQKkhd2mEipAQ0sFswjbB8hFtOaHabOvIEU5ysAiHA7668rcdk8vXQQYaT-WNcpQr6z6AI");'></div>
+<div class="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent"></div>
+<div class="absolute bottom-0 left-0 p-4">
+<div class="flex items-center gap-2 mb-1">
+<span class="relative flex h-2 w-2">
+<span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-red-400 opacity-75"></span>
+<span class="relative inline-flex rounded-full h-2 w-2 bg-red-500"></span>
+</span>
+<p class="text-xs font-bold text-white uppercase tracking-wider">LIVE</p>
+</div>
+<p class="text-base font-bold text-white">Al-Hilal vs. Al-Nassr</p>
+<p class="text-sm text-gray-300">Saudi Pro League</p>
+</div>
+</div>
+<div class="relative rounded-xl overflow-hidden shadow-lg group">
+<div class="w-full h-32 bg-center bg-no-repeat bg-cover" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBHE8c8VJzRwnp4KLKXWWnoNoX25lpU91T4RPm_KNvIKxCmJKIdivGS-RQ5bQXn7LaZfBcI6TaNWWpIHFPA3xkKwELVkLR-LfR8Oe4mx2oxghRwq9tSXt0Egr6k1f7jpe_OrlkcxNjToDYv3wtYmEUW4md6nHvWgrF30kI8eoimmqSnWbE5MAJr5DPe1W7CCiYh9zoSeTxGZvtuVspHMWntVyqmSG7H5YwT_JHvQn3x_oRAE5B_RWzt0K9SCSf5pye3_jzJhOCEbQc");'></div>
+<div class="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent"></div>
+<div class="absolute bottom-0 left-0 p-4">
+<div class="flex items-center gap-2 mb-1">
+<span class="relative flex h-2 w-2">
+<span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-red-400 opacity-75"></span>
+<span class="relative inline-flex rounded-full h-2 w-2 bg-red-500"></span>
+</span>
+<p class="text-xs font-bold text-white uppercase tracking-wider">LIVE</p>
+</div>
+<p class="text-base font-bold text-white">Lakers vs. Celtics</p>
+<p class="text-sm text-gray-300">NBA</p>
+</div>
+</div>
+</div>
+</section>
+</main>
+</div>
+<footer class="sticky bottom-0 border-t border-gray-200/10 dark:border-gray-800/80 bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-sm pb-safe">
+<div class="flex justify-around p-2">
+<a class="flex flex-col items-center justify-center gap-1 text-gray-500 dark:text-gray-400 w-1/4" href="#">
+<span class="material-symbols-outlined !fill-0">home</span>
+<p class="text-xs font-medium">Home</p>
+</a>
+<a class="flex flex-col items-center justify-center gap-1 text-primary w-1/4" href="#">
+<span class="material-symbols-outlined">explore</span>
+<p class="text-xs font-bold">Explore</p>
+</a>
+<a class="flex flex-col items-center justify-center gap-1 text-gray-500 dark:text-gray-400 w-1/4" href="#">
+<span class="material-symbols-outlined !fill-0">movie</span>
+<p class="text-xs font-medium">Highlights</p>
+</a>
+<a class="flex flex-col items-center justify-center gap-1 text-gray-500 dark:text-gray-400 w-1/4" href="#">
+<span class="material-symbols-outlined !fill-0">person</span>
+<p class="text-xs font-medium">Profile</p>
+</a>
+</div>
+</footer>
+</div>
+
+</body></html>

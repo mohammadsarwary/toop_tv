@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<title>Stitch Design</title>
+<link href="data:image/x-icon;base64," rel="icon" type="image/x-icon"/>
+<link crossorigin="" href="https://fonts.gstatic.com/" rel="preconnect"/>
+<link as="style" href="https://fonts.googleapis.com/css2?display=swap&amp;family=Inter:wght@400;500;700;900&amp;family=Noto+Sans:wght@400;500;700;900" onload="this.rel='stylesheet'" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script>
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "primary": "#06f957",
+            "background-light": "#f5f8f6",
+            "background-dark": "#0f2316",
+          },
+          fontFamily: {
+            "display": ["Inter"]
+          },
+          borderRadius: {
+            "DEFAULT": "0.5rem",
+            "lg": "1rem",
+            "xl": "1.5rem",
+            "full": "9999px"
+          },
+        },
+      },
+    }
+  </script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="font-display bg-background-light dark:bg-background-dark">
+<div class="relative flex min-h-screen w-full flex-col justify-between">
+<div class="flex-grow">
+<header class="sticky top-0 z-10 flex items-center justify-between bg-background-light/80 p-4 backdrop-blur-sm dark:bg-background-dark/80">
+<h1 class="text-xl font-bold text-slate-900 dark:text-white flex-1 text-center">Live Sports</h1>
+<button class="flex h-10 w-10 items-center justify-center rounded-full text-slate-700 hover:bg-slate-200 dark:text-slate-300 dark:hover:bg-slate-800">
+<span class="material-symbols-outlined">
+            settings
+          </span>
+</button>
+</header>
+<main class="p-4 space-y-8">
+<section>
+<h2 class="text-lg font-bold text-slate-900 dark:text-white px-4 pb-4">Live Now</h2>
+<div class="space-y-4">
+<div class="bg-slate-200/50 dark:bg-slate-800/50 rounded-xl p-4 flex items-center gap-4 shadow-md backdrop-blur-md">
+<div class="flex-1 space-y-3">
+<div>
+<p class="text-sm font-medium text-primary">Live</p>
+<p class="font-bold text-slate-900 dark:text-white">Kabul Eagles vs. Herat Lions</p>
+<p class="text-sm text-slate-600 dark:text-slate-400">Cricket - Afghanistan Premier League</p>
+</div>
+<button class="flex items-center justify-center gap-2 rounded-full bg-primary px-4 py-2 text-sm font-bold text-black">
+<span class="material-symbols-outlined text-base">play_arrow</span>
+<span>Watch Live</span>
+</button>
+</div>
+<div class="w-28 h-28 bg-center bg-no-repeat bg-cover rounded-lg" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuATljQKjEXbgHsJPphDqktpx_y2yBHhb65eDAC_uuRcDock6XffYR73ctj3EGcgWuPOVgBM0Kj0L0lAN9uZ5LAqIjRXoN2tq6nBDGfA9kFD8SmgU2oqZRhdivHzhtqRc-OEofj081cCqJhJwKxzYme-YesqdgcTN-MwEPaAP3IIQfjgHD6GuiB9Hwtdre6wnYycmF-NIPB41M8uwj7a2HN7Y8JjOWYzekj8l-u7YLSpKUuRMRUkBwb2wdROp6fCf6mv0FmRoaZIzUg');"></div>
+</div>
+<div class="bg-slate-200/50 dark:bg-slate-800/50 rounded-xl p-4 flex items-center gap-4 shadow-md backdrop-blur-md">
+<div class="flex-1 space-y-3">
+<div>
+<p class="text-sm font-medium text-primary">Live</p>
+<p class="font-bold text-slate-900 dark:text-white">Mazar-i-Sharif Falcons vs. Kandahar Rhinos</p>
+<p class="text-sm text-slate-600 dark:text-slate-400">Football - Afghan League</p>
+</div>
+<button class="flex items-center justify-center gap-2 rounded-full bg-primary px-4 py-2 text-sm font-bold text-black">
+<span class="material-symbols-outlined text-base">play_arrow</span>
+<span>Watch Live</span>
+</button>
+</div>
+<div class="w-28 h-28 bg-center bg-no-repeat bg-cover rounded-lg" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAkKMs2pE6NXZwV9KdDGhHzp5gD1jMAlBtVM0a9TjFfDJv2XnEM6pngXc1ePrCabi7Ed2PQCuBV-9PPU0mWKIY83N6GcMs1Ukrzxfvgvw0pak-Y_5W865LesXz_uGDoizo-tFIWFBepmsAd-ARYaZwQPC8D2RTlvGTz_xwI12HPw1EvbLkdHireYWVUrMMTUtZ0HJzR2iK-G03q1_ubzQm9JzDfhTscXsvZfhWZ6RXPhypQ8S8551KHuORihnsUIE_-3qqPSN2lJ0Q');"></div>
+</div>
+</div>
+</section>
+<section>
+<h2 class="text-lg font-bold text-slate-900 dark:text-white px-4 pb-4">Upcoming Matches</h2>
+<div class="flex space-x-4 overflow-x-auto pb-4 [-ms-scrollbar-style:none] [scrollbar-width:none] [&amp;::-webkit-scrollbar]:hidden">
+<div class="flex-shrink-0 w-48 space-y-2">
+<div class="w-full h-28 bg-center bg-no-repeat bg-cover rounded-lg" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCHqNLtxSLqleMcIm8VFG_EnioTfpCvl63dboDjE9Gh7005-LBIAbDI1V3hCDusZsHVyb9rYaf29wGzlidROep4Ybj56PHWemStH81l9DQfuGY8SzjO4paHcVKJX28YphTU1JBx77EBriZ2r480wdMN2FEBgdsXwl-wOzvX1b1OFLv7o0eq99j5mXccL2T3pb8wefsCFP6FYRe9uVwbp2BVAn_CTorR9eQ8mAvReud-CD4lNh7bDtsCK_MvraxmmZYSHghPn1JGQ2Q');"></div>
+<div>
+<p class="font-semibold text-slate-900 dark:text-white">Kabul Eagles vs. Herat Lions</p>
+<p class="text-sm text-slate-600 dark:text-slate-400">Cricket - APL</p>
+</div>
+</div>
+<div class="flex-shrink-0 w-48 space-y-2">
+<div class="w-full h-28 bg-center bg-no-repeat bg-cover rounded-lg" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCYHtL_SAIiqvNoZFh7COjw6c4TCLUpJk_ipeCG9NYoL4sUqiJeCrOJbMv9BFvYPcxRDI1Tf6BgEeeC2uLGo_LJIdNvUKx5qtreZAj6OWGVz9pMLN3ISAbF4FiUQdcychLzEUna-y_NQUut2niDaKo9aNX5aesgYEZiu-ySFyrW04XNSD2nXfDX4vZf0bwpsusbcQX-7hUwqXddSqVJjQKKlq1mB9W6NgxF-c-fd3JCYrzy-74EpVX7JXYLUBEOe7SMxBNQx3kkD1I');"></div>
+<div>
+<p class="font-semibold text-slate-900 dark:text-white">Mazar-i-Sharif vs. Kandahar</p>
+<p class="text-sm text-slate-600 dark:text-slate-400">Football - Afghan League</p>
+</div>
+</div>
+<div class="flex-shrink-0 w-48 space-y-2">
+<div class="w-full h-28 bg-center bg-no-repeat bg-cover rounded-lg" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCI_oXKRLlQ0ejHyOd5aSjGNOaEc_vr1rCh1YdRtjkUQxRb0nbhZSYcYEbhx9LW5BO-CZikQbWWCRYUes0JDNtlfQlJ2ISfmODmzjHAQObRGusvCmBA0lc3f4oIc3GXiUPV6Wh-4_kuz1H3MhTAJUDrxXqT-QN8_NCUIFlruKwQo9L0uQdlBGPvNbQcPxp33fBSWe4YEl01hV9TqS2DZr9i8sM_jb1FFpfjhHYqs5t3bqo-rsa5U1WwnOtss0cb04DvYvQ47zRjoOA');"></div>
+<div>
+<p class="font-semibold text-slate-900 dark:text-white">Balkh Bulls vs. Nangarhar</p>
+<p class="text-sm text-slate-600 dark:text-slate-400">Basketball - Afghan League</p>
+</div>
+</div>
+</div>
+</section>
+<section>
+<h2 class="text-lg font-bold text-slate-900 dark:text-white px-4 pb-4">Top Highlights</h2>
+<div class="flex space-x-4 overflow-x-auto pb-4 [-ms-scrollbar-style:none] [scrollbar-width:none] [&amp;::-webkit-scrollbar]:hidden">
+<div class="flex-shrink-0 w-64 space-y-2">
+<div class="relative w-full h-36 bg-center bg-no-repeat bg-cover rounded-lg" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBB0JW-_Ich3akMoMjYhOu_bZsfvhDlyY07eh_pbRbCCEmW4ZxEn0XHrvbvB1k4iWtx8vXIvakRmt0DGWjXL7ZQ5JVJFg4RldNhBbdVqpNRbW76cigPqv4NpT9qS9OZMOdSLIdqdcbwgr8W9mnZLahPT1QQ8b7hnzY5mLPsmO07-wtJlhPSMahL88T7UfaFytGR9ZUe8-oqEycaFu5CQwf8WsfK4pZ5GSEMaEovzowKqhSq5dkNWvRKZCVYOKs2-aKwieLNAs6Tc9o');">
+<div class="absolute inset-0 bg-black/40 flex items-center justify-center rounded-lg">
+<span class="material-symbols-outlined text-white text-5xl">play_circle</span>
+</div>
+</div>
+<div>
+<p class="font-semibold text-slate-900 dark:text-white">Highlights: Kabul vs. Herat</p>
+<p class="text-sm text-slate-600 dark:text-slate-400">Cricket - APL</p>
+</div>
+</div>
+<div class="flex-shrink-0 w-64 space-y-2">
+<div class="relative w-full h-36 bg-center bg-no-repeat bg-cover rounded-lg" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCM0LKUXOiw6jsHmfBCgma2_kQ36utHtPExUW3yHuFpHP9mT5qwwCCQcBwcvqP2LqXJ8Ui1qY0TXvl8vyla6IA8o-SdtADJVulnhG7MquVhqdPAFuxoeHjgNuIKhRQS0dxhpTNwbVm4qcKvY88yuSGOsrSLuHaR6sUWK9uscunSoPQUlFxqxbrsgalV-cfTIhkHn9LutBB4cCPAvlxXoBtDJmZCIK_E6YBbX_XHuRb9McEVr3M3RUUoQhPBx8etV4VLdbgJFDomVfk');">
+<div class="absolute inset-0 bg-black/40 flex items-center justify-center rounded-lg">
+<span class="material-symbols-outlined text-white text-5xl">play_circle</span>
+</div>
+</div>
+<div>
+<p class="font-semibold text-slate-900 dark:text-white">Goals: Mazar-i-Sharif vs. Kandahar</p>
+<p class="text-sm text-slate-600 dark:text-slate-400">Football - Afghan League</p>
+</div>
+</div>
+<div class="flex-shrink-0 w-64 space-y-2">
+<div class="relative w-full h-36 bg-center bg-no-repeat bg-cover rounded-lg" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuB3AAcFU28l8ibdzVeEPZaTZ_Hoo3RRvhdJoCQwXMGT2DIQkf1CxE8BOQw03UWtPylR651-z6wHr5_WgAN26w-vHrtOaxQCUeuQe_tejZILilER_Y0y6e6G1oXiOjFJCPMLBvXazQzKSir-Fouk-aQZZwbOm155XqdyTX7XadVo5BoLfx-oS4Y6rD0bAIUL2pC74uwyZzYKQuNzq3G8ZT9Wmfyqb3augkaLzx4tewIvpxLz4KgYsUxSbDIx92v_hEolefdwCwznN38');">
+<div class="absolute inset-0 bg-black/40 flex items-center justify-center rounded-lg">
+<span class="material-symbols-outlined text-white text-5xl">play_circle</span>
+</div>
+</div>
+<div>
+<p class="font-semibold text-slate-900 dark:text-white">Best Plays: Balkh vs. Nangarhar</p>
+<p class="text-sm text-slate-600 dark:text-slate-400">Basketball - Afghan League</p>
+</div>
+</div>
+</div>
+</section>
+</main>
+</div>
+<footer class="sticky bottom-0 bg-background-light/90 border-t border-slate-200 dark:border-slate-800 dark:bg-background-dark/90 backdrop-blur-sm">
+<nav class="flex justify-around p-2">
+<a class="flex flex-col items-center justify-center w-full gap-1 rounded-lg py-1 text-primary" href="#">
+<span class="material-symbols-outlined">home</span>
+<span class="text-xs font-medium">Home</span>
+</a>
+<a class="flex flex-col items-center justify-center w-full gap-1 rounded-lg py-1 text-slate-600 dark:text-slate-400 hover:text-primary dark:hover:text-primary" href="#">
+<span class="material-symbols-outlined">search</span>
+<span class="text-xs font-medium">Explore</span>
+</a>
+<a class="flex flex-col items-center justify-center w-full gap-1 rounded-lg py-1 text-slate-600 dark:text-slate-400 hover:text-primary dark:hover:text-primary" href="#">
+<span class="material-symbols-outlined">movie</span>
+<span class="text-xs font-medium">Highlights</span>
+</a>
+<a class="flex flex-col items-center justify-center w-full gap-1 rounded-lg py-1 text-slate-600 dark:text-slate-400 hover:text-primary dark:hover:text-primary" href="#">
+<span class="material-symbols-outlined">person</span>
+<span class="text-xs font-medium">Profile</span>
+</a>
+</nav>
+</footer>
+</div>
+
+</body></html>
